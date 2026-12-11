@@ -18,7 +18,7 @@ A macro market research and time-series modeling framework in Python (`pandas`) 
 
 ## Mathematical Specifications
 
-### 1. Conditional Variance Dynamics ($\text{GARCH}(1,1)$)
+### 1. Conditional Variance Dynamics (GARCH(1,1))
 
 $$\sigma_t^2 = \omega + \alpha \varepsilon_{t-1}^2 + \beta \sigma_{t-1}^2$$
 
